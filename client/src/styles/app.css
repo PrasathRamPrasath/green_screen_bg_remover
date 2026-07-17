@@ -1,0 +1,203 @@
+.app-shell {
+  min-height: 100vh;
+}
+
+.app-sider {
+  background: linear-gradient(180deg, var(--sidebar-start), var(--sidebar-end)) !important;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: auto;
+}
+
+.app-sider .ant-layout-sider-children {
+  display: flex;
+  flex-direction: column;
+}
+
+.app-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 18px;
+  color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.app-logo-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.16);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+
+.app-logo-text {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.app-menu {
+  background: transparent !important;
+  border-inline-end: none !important;
+  flex: 1;
+}
+
+.app-menu .ant-menu-item {
+  margin: 4px 12px !important;
+  width: calc(100% - 24px);
+  border-radius: 10px !important;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--surface) !important;
+  border-bottom: 1px solid var(--border);
+  padding: 0 24px !important;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: 64px;
+}
+
+.app-header-trigger {
+  border: none;
+  background: var(--surface-muted);
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--ink-700);
+}
+
+.app-header-trigger:hover {
+  background: var(--brand-50);
+  color: var(--brand-600);
+}
+
+.app-header-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ink-900);
+  margin: 0;
+  flex: 1;
+}
+
+.app-header-right {
+  display: flex;
+  align-items: center;
+}
+
+.app-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 10px;
+}
+
+.app-user:hover {
+  background: var(--surface-muted);
+}
+
+.app-avatar {
+  background: var(--brand-100) !important;
+  color: var(--brand-600) !important;
+}
+
+.app-user-name {
+  font-weight: 600;
+  color: var(--ink-700);
+  max-width: 140px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.app-content {
+  padding: 24px;
+  background: var(--surface-muted);
+  min-height: calc(100vh - 64px);
+}
+
+.stat-card {
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border);
+}
+
+.stat-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--brand-50);
+  color: var(--brand-600);
+  margin-bottom: 12px;
+}
+
+.dashboard-second-row {
+  margin-top: 4px;
+}
+
+.activity-card,
+.quick-action-card {
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border);
+  height: 100%;
+}
+
+.activity-thumb {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: var(--surface-muted);
+}
+
+.quick-action-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  color: var(--brand-600);
+}
+
+.quick-action-card h3 {
+  margin: 8px 0 0;
+  color: var(--ink-900);
+}
+
+.quick-action-card p {
+  color: var(--ink-500);
+  margin: 0 0 12px;
+}
+
+.history-thumb {
+  width: 56px;
+  height: 56px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: var(--surface-muted);
+}
+
+.history-actions {
+  display: flex;
+  gap: 4px;
+}

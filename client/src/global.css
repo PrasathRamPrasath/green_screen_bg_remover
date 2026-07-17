@@ -1,0 +1,58 @@
+:root {
+  --brand-50: #f2f0ff;
+  --brand-100: #e4e0ff;
+  --brand-500: #5b4fe9;
+  --brand-600: #4a3fd6;
+  --brand-700: #3c33b0;
+  --ink-900: #0f0e2e;
+  --ink-700: #2f2d5c;
+  --ink-500: #64628a;
+  --surface: #ffffff;
+  --surface-muted: #f8f9ff;
+  --border: #e6e4f7;
+  --sidebar-start: #1e1b4b;
+  --sidebar-end: #2d2a6e;
+  --shadow-sm: 0 1px 2px rgba(15, 14, 46, 0.06);
+  --shadow-md: 0 8px 24px rgba(15, 14, 46, 0.08);
+  --shadow-lg: 0 16px 40px rgba(15, 14, 46, 0.12);
+  --radius-md: 12px;
+  --radius-lg: 16px;
+}
+
+.public-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 48px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.public-navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--ink-900);
+  text-decoration: none;
+}
+
+.public-navbar-brand svg {
+  color: var(--brand-500);
+}
+
+.public-navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (max-width: 640px) {
+  .public-navbar {
+    padding: 14px 20px;
+  }
+}
